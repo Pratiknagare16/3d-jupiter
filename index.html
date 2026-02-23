@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>NASA-Grade Earth Visualization | 3D Interactive Globe</title>
-  <meta name="description" content="Cinematic, physically realistic 3D Earth visualization with real-time rotation, moon orbit, atmosphere, and satellite tracking." />
+  <title>NASA-Grade Jupiter Visualization | 3D Interactive Gas Giant</title>
+  <meta name="description" content="Cinematic, physically realistic 3D Jupiter visualization with animated gas bands, storm dynamics, volumetric atmosphere, and real-time rotation." />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,7 +28,7 @@
     }
     #overlay .title {
       font-size: 14px; font-weight: 600;
-      color: #7eb8ff;
+      color: #ffb347;
       letter-spacing: 0.06em;
       text-transform: uppercase;
       margin-bottom: 4px;
@@ -45,7 +45,7 @@
     }
     #utc-clock {
       font-variant-numeric: tabular-nums;
-      color: rgba(126, 184, 255, 0.7);
+      color: rgba(255, 179, 71, 0.7);
       font-weight: 400;
     }
     canvas { display: block; }
@@ -54,11 +54,11 @@
 <body>
   <div id="app"></div>
   <div id="overlay">
-    <div class="title">🌍 Earth Visualization</div>
+    <div class="title">🪐 Jupiter Visualization</div>
     <div class="subtitle">Real-time 3D &middot; Orbit with mouse &middot; Scroll to zoom</div>
   </div>
   <div id="info-bar">
-    <span>Axial tilt 23.44° &middot; Real-time UTC rotation</span>
+    <span>Axial tilt 3.13° &middot; Fastest rotation in solar system (~10h)</span>
     <span id="utc-clock"></span>
   </div>
   <script type="importmap">
